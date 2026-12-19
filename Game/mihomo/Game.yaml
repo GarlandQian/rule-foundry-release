@@ -1,0 +1,8 @@
+payload:
+  - DOMAIN-KEYWORD,steambroadcast
+  - DOMAIN-KEYWORD,steamstore
+  - DOMAIN-KEYWORD,steamuserimages
+  - DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
+  - DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+  - DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+  - DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$
