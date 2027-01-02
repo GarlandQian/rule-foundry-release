@@ -1,0 +1,6 @@
+payload:
+  - DOMAIN-SUFFIX,xns.one
+  - DOMAIN-SUFFIX,argotunnel.com
+  - DOMAIN-SUFFIX,cftunnel.com
+  - DOMAIN-SUFFIX,tailscale.com
+  - DOMAIN-SUFFIX,tailscale.io
